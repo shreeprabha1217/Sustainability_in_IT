@@ -11,7 +11,7 @@ Every wasted CPU cycle in a backend uses energy. These three small Java programs
 
 Each demo is a single file, so Java can run it directly without compiling first.
 
-## Visual dashboard (recommended for the talk)
+## Visual dashboard 
 
 ```
 java src/GreenDemoDashboard.java
@@ -25,9 +25,8 @@ Opens one window with three tabs and live charts. Pure Java Swing, nothing to in
 | 2. N+1 queries | A bar climbing to 101 queries while the SQL log scrolls, then a single join query. |
 | 3. Caching | Database calls per second: full red bars without a cache, green bars at 0 with a cache, plus one refresh when it expires. |
 
-In each tab, click **Run BEFORE**, explain, then click **Run AFTER**. The window warms up the JVM for a few seconds when it opens, so wait until the buttons are enabled.
 
-To rehearse, or as a backup on stage, run a tab automatically:
+Run a tab automatically:
 
 ```
 java -Ddemo.tab=2 -Ddemo.autorun=true src/GreenDemoDashboard.java
